@@ -24,6 +24,10 @@
 |---|---|---|
 | `Baegugu` | 웹(Next.js) · 백엔드(Spring Boot) | 2,400+ |
 | `baegugu_app` | 모바일 앱(Flutter) | 540+ |
+| `baegugu-review` <sub>private</sub> | 경기 비디오 판독 보조 시스템(Node.js · OBS) | — |
+
+> **비디오 판독 보조 시스템** — 캠코더 → 캡처보드 → OBS 리플레이 버퍼를 묶어, 기록관이 아이패드에서
+> 최근 2분 경기 장면을 프레임 단위로 확인하는 로컬 시스템. 판독 경로는 전 구간 오프라인으로 동작합니다.
 
 `Web` Next.js · TypeScript &nbsp;|&nbsp; `Server` Spring Boot · JPA · PostgreSQL &nbsp;|&nbsp; `Mobile` Flutter · Riverpod &nbsp;|&nbsp; `Infra` GCP Cloud Run &nbsp;|&nbsp; `AI` Gemini 2.5 Flash &nbsp;|&nbsp; `Auth/Push` Firebase · FCM
 
